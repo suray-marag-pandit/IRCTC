@@ -1,0 +1,57 @@
+[
+  {
+    "userId": "usr_1a2b3c4d",
+    "name": "Alice Johnson",
+    "password": "Password123!",
+    "hashPassword": "$2a$10$wL4G2TRf.j2qB3z5S1k6y.ZJ9fH5h4e8i3T7n2kG6jR1d0eF2aB4",
+    "ticketBooked": [
+      {
+        "ticketId": "tkt_987xyz",
+        "movieName": "Quantum Drift",
+        "showTime": "2025-08-21T18:30:00Z",
+        "seats": ["F5", "F6"]
+      }
+    ]
+  },
+  {
+    "userId": "usr_5e6f7g8h",
+    "name": "Bob Williams",
+    "password": "SecurePassword#2",
+    "hashPassword": "$2a$10$eF5gH2jK1lM4nO7pQ9rS3tU6vW8xY0z.A2bC4dE6fG8hI0jK2lM4",
+    "ticketBooked": [
+      {
+        "ticketId": "tkt_654uvw",
+        "movieName": "Neon City Blues",
+        "showTime": "2025-08-22T21:00:00Z",
+        "seats": ["C1", "C2", "C3"]
+      },
+      {
+        "ticketId": "tkt_321pqr",
+        "movieName": "Echoes of Tomorrow",
+        "showTime": "2025-08-25T15:00:00Z",
+        "seats": ["J10"]
+      }
+    ]
+  },
+  {
+    "userId": "usr_9i0j1k2l",
+    "name": "Carol Davis",
+    "password": "MySecretPass1",
+    "hashPassword": "$2a$10$nO7pQ9rS3tU6vW8xY0z.A2bC4dE6fG8hI0jK2lM4nO7pQ9rS3tU6",
+    "ticketBooked": []
+  },
+  {
+    "userId": "usr_3m4n5o6p",
+    "name": "David Miller",
+    "password": "P@ssw0rd2025",
+    "hashPassword": "$2a$10$dE6fG8hI0jK2lM4nO7pQ9rS3tU6vW8xY0z.A2bC4dE6fG8hI0jK2",
+    "ticketBooked": [
+      {
+        "ticketId": "tkt_112abc",
+        "movieName": "Quantum Drift",
+        "showTime": "2025-08-21T18:30:00Z",
+        "seats": ["A12"]
+      }
+    ]
+  }
+]
